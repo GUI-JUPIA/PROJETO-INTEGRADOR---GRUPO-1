@@ -135,7 +135,7 @@ Projeto-Integrador-1s/
 
 ### Diagrama de Relacionamento
 
-![Diagrama do Banco de Dados](diagrama_banco.jpeg)
+<img width="832" height="569" alt="image" src="https://github.com/user-attachments/assets/f20b01c0-d289-486c-8851-dc1f1f1583d9" />
 
 O banco de dados é composto por **6 tabelas** com os seguintes relacionamentos:
 
