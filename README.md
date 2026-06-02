@@ -515,10 +515,7 @@ A prioridade é calculada automaticamente com base nos fatores **Impacto** e **U
 
 ## 👥 Autores
 
-Desenvolvido como Projeto Integrador do 1º Semestre.
+
 
 ---
 
-## 📄 Licença
-
-Este projeto foi desenvolvido para fins acadêmicos.
